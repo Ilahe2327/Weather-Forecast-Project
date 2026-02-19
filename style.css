@@ -1,0 +1,80 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-image: url(HavaProqnozuSekil.jpg);
+    /* background-image: url(payizHavaProqnozu.webp); */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+}
+
+.container {
+    background-color: #97bde1;
+    /* background-color: rgb(112, 112, 170); */
+    width: 400px;
+    display: flex;
+    margin-top: -50px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.7;
+    box-shadow: 15px 15px 20px #020121;
+}
+
+.header {
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.title {
+    color: #0b0a62;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 2.2rem;
+    margin: 10px;
+}
+
+.searchInput {
+    width: 80%;
+    padding: 13px;
+    margin-top: 13px;
+    border: none;
+    background-color: transparent;
+    outline: none;
+    color: #060528;
+    font-weight: 500;
+    font-size: 1.6rem;
+    text-align: center;
+    border-bottom: 1px solid #060528;
+}
+
+.content {
+    padding: 20px;
+
+}
+
+.content>div{
+    font-size: 2.8rem;
+    font-weight: 600;
+    /* color: #0b0a62; */
+    color: #d6152b;
+    padding: 4px;
+    text-align: center;
+
+}
+.declaration { 
+    font-size: 1rem !important;
+    font-weight: 600;
+}
